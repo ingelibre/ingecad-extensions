@@ -1,0 +1,20 @@
+id = "arquitectura"
+version = "0.41.0"
+author = "Alfonso José Carrillo Sánchez"
+author_url = "https://github.com/maxQtu"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/maxQtu/Arquitectura"
+download = "https://github.com/maxQtu/Arquitectura/releases/download/v0.41.0/Arquitectura_0.41.0.zip"
+sha256 = "e4f6b790ddb161166967e1d5649c603060ea0460138cfbeec66a76b406611439"
+ingecad = "0.8.0"
+tags = ["architecture", "drawing", "annotation", "import-export"]
+
+[name]
+es = "Arquitectura"
+en = "Arquitectura"
+pt = "Arquitectura"
+
+[summary]
+es = "Delineación arquitectónica 2D con muros inteligentes, carpinterías, niveles, vistas automáticas y exportación a IngeTrazo."
+en = "2D architectural drafting with smart walls, openings, levels, automatic views and IngeTrazo export."
+pt = "Desenho arquitetônico 2D com paredes inteligentes, esquadrias, níveis, vistas automáticas e exportação para IngeTrazo."
