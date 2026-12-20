@@ -1,11 +1,11 @@
 id = "arquitectura"
-version = "0.41.0"
+version = "0.41.1"
 author = "Alfonso José Carrillo Sánchez"
 author_url = "https://github.com/maxQtu"
 license = "GPL-3.0-or-later"
 repository = "https://github.com/maxQtu/Arquitectura"
-download = "https://github.com/maxQtu/Arquitectura/releases/download/v0.41.0/Arquitectura_0.41.0.zip"
-sha256 = "e4f6b790ddb161166967e1d5649c603060ea0460138cfbeec66a76b406611439"
+download = "https://github.com/maxQtu/Arquitectura/releases/download/v0.41.1/Arquitectura_0.41.1.zip"
+sha256 = "b7fd7b793d941a8ee35b70b2e302d212f29ee08af34419444bbb292950d3129d"
 ingecad = "0.8.0"
 tags = ["architecture", "drawing", "annotation", "import-export"]
 
