@@ -8,6 +8,7 @@ download = "https://github.com/maxQtu/Arquitectura/releases/download/v0.41.1/Arq
 sha256 = "b7fd7b793d941a8ee35b70b2e302d212f29ee08af34419444bbb292950d3129d"
 ingecad = "0.8.0"
 tags = ["architecture", "drawing", "annotation", "import-export"]
+screenshot = "arquitectura.jpg"
 
 [name]
 es = "Arquitectura"
