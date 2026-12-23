@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-20T20:32Z",
+ "generated": "2026-12-23T11:36Z",
  "tags": [
   "annotation",
   "architecture",
@@ -31,6 +31,7 @@
     "annotation",
     "import-export"
    ],
+   "screenshot": "arquitectura.jpg",
    "name": {
     "es": "Arquitectura",
     "en": "Arquitectura",
