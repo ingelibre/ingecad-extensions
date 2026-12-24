@@ -1,0 +1,21 @@
+id = "ign_france"
+version = "0.2.0"
+author = "YannFR81"
+author_url = "https://github.com/YannFR81"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/YannFR81/ingecad-ign-france"
+download = "https://github.com/YannFR81/ingecad-ign-france/releases/download/v0.2.0/ign_france-0.2.0.zip"
+sha256 = "ee6c7b29e59f0635965799591ee05b8eb1e71a82b934beff9a0264609cd0eb9c"
+ingecad = "0.8.0"
+tags = ["gis", "topography"]
+screenshot = "ign_france.jpg"
+
+[name]
+es = "IGN Francia"
+en = "IGN France"
+pt = "IGN França"
+
+[summary]
+es = "Proyecciones francesas del IGN (Lambert 93, CC42 a CC50) e imagen de la Geoplataforma IGN (ortofoto HR 20 cm, infrarroja, Plan IGN y catastro transparente) sin remuestreo."
+en = "French IGN projections (Lambert 93, CC42 to CC50) and IGN Geoplateforme imagery (20 cm HR orthophoto, infrared, Plan IGN map and transparent cadastre) without resampling."
+pt = "Projeções francesas do IGN (Lambert 93, CC42 a CC50) e imagens da Geoplataforma IGN (ortofoto HR 20 cm, infravermelha, mapa Plan IGN e cadastro transparente) sem reamostragem."
