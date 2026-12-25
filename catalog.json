@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-24T11:10Z",
+ "generated": "2026-12-25T15:16Z",
  "tags": [
   "annotation",
   "architecture",
@@ -17,13 +17,13 @@
  "extensions": [
   {
    "id": "arquitectura",
-   "version": "0.41.1",
+   "version": "0.42.1",
    "author": "Alfonso José Carrillo Sánchez",
    "author_url": "https://github.com/maxQtu",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/maxQtu/Arquitectura",
-   "download": "https://github.com/maxQtu/Arquitectura/releases/download/v0.41.1/Arquitectura_0.41.1.zip",
-   "sha256": "b7fd7b793d941a8ee35b70b2e302d212f29ee08af34419444bbb292950d3129d",
+   "download": "https://github.com/maxQtu/Arquitectura/releases/download/v0.42.1/Arquitectura_0.42.1.zip",
+   "sha256": "aa747447c1cd2eda8fa305eff72695510d0cfebaf4c20992f15ffc5399179586",
    "ingecad": "0.8.0",
    "tags": [
     "architecture",
@@ -44,7 +44,7 @@
    },
    "reviewed": false,
    "added_at": "2026-12-14T12:21Z",
-   "updated_at": "2026-12-20T20:31Z"
+   "updated_at": "2026-12-25T15:15Z"
   },
   {
    "id": "ign_france",
